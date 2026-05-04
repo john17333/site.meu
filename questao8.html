@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+    <style>
+        table, th, td {
+            border: 1px solid white: 100%;
+            border-collapse: collpase; 
+        }
+        th, td {
+            padding: 5px 6px;
+        }
+        th {
+            background-color: rgba(239, 127, 24, 0.944);
+            color: w;
+        }
+        * {
+            font-family: Georgia, 'Times New Roman', Times, serif;
+        }
+        /*odd aplicado a todos os elementos impares*/
+        table tr:nth-child(odd) {
+            background-color:#f49118f2;
+        }
+
+         /*even aplicado a todos os elementos pares*/
+        table tr:nth-child(even) {
+           background-color: rgba(52, 52, 243, 0.804);
+        }    
+        
+    </style>
+</head>
+
+<body>
+    <img class="logo" src="senac_logo.png">
+
+    
+    <h1 style="font-size: 28px; font-weight: 800px; font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;>servico nacional de aprendizagem<br></h1>
+    <ol>
+        <h2 class="primeira-maiuscula">venha fazer parte do senac santa ines 2026<br></h2>
+            <li> os melhores cursos da regiao<br></li>
+                 <li> curso de administracao<br></li>
+                     <li>curso de logistica<br></li>
+                             <li>curso de tecnico de informatica para internet<br></li>
+                                     <li>e curso de recondicionalmento de computadores<br></li>
+    </ol>
+
+    <a href="https://ma.senac.br">senac</a>
+    <ol>
+        <h3>venha crescer no senac<br></h3>
+        <li>venha aprender com a gente<br></li>
+        <li>esperamos por voce<br></li>
+    </ol>
+    <table border="1" style = "1">
+       
+        <tr>
+            <th>curso</th>
+            <th>horarios</th>
+            <th>turnos</th>
+        </tr>
+        <tr>
+            <td>administracao<b></b></td>
+            <td>14:00 as 18:00<b></b></td>
+            <td>vespertino<b></b></td>
+        </tr>
+        <tr>
+            <td>logistica<b></b></td>
+            <td>14:00 as 18:00<b></b></td>
+            <td>vespertino<b></b></td>
+        </tr>
+        <tr>
+            <td>estetica<b></b></td>
+            <td>14:00 as 18:00<b></b></td>
+            <td>vespertino<b></b></td>
+        </tr>
+        <tr>
+            <td>introducao a informatica<b></b></td>
+            <td>14:00 as 16:00<b></b></td>
+            <td>vespertino<b></b></td>
+        </tr>
+        <tr>
+            <td>tecnico de suporte de informatica<b></b></td>
+            <td>18:15 as 22:00</td>
+            <td>noturno<b></b></td>
+            <tr>
+                <td>infomatica para internet<b></b></td>
+                <td>18:15 as 22:00<b></b></td>
+                <td>noturno<b></b></td>
+            </tr>
+
+         </table>
+<br>       
+<input id="n1" placeholder="digite a nota 1"><br>
+    <input id="n2" placeholder="digite a nota 2"><br>
+    <input id="n3" placeholder="digite a nota 3"><br>
+    <button onclick="calcularmedia()">calcularmedia</button>
+
+
+</body>
+
+
+</html>
